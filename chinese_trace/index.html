@@ -36,15 +36,15 @@
             <div class="input-group">
                 <label for="difficulty-level">Difficulty Level:</label>
                 <select id="difficulty-level">
-                    <option value="all" selected>All Levels</option>
-                    <option value="easy">Easy (Simple strokes)</option>
+                    <option value="all">All Levels</option>
+                    <option value="easy" selected>Easy (Simple strokes)</option>
                     <option value="medium">Medium (Common characters)</option>
                     <option value="difficulty">Difficult (More complex)</option>
                 </select>
             </div>
             <div class="input-group">
                 <label for="page-count">Number of Pages:</label>
-                <input type="number" id="page-count" value="1" min="1">
+                <input type="number" id="page-count" value="20" min="1">
             </div>
             <div class="input-group">
                 <label for="rows-count">Rows per Page:</label>
@@ -55,8 +55,8 @@
                 <input type="number" id="cols-count" value="9" min="1">
             </div>
             <div class="input-group checkbox-group">
-                <label><input type="checkbox" id="include-pinyin"> Include Pinyin</label>
-                <label><input type="checkbox" id="include-english"> Include English</label>
+                <label><input type="checkbox" id="include-pinyin" checked> Include Pinyin</label>
+                <label><input type="checkbox" id="include-english" checked> Include English</label>
             </div>
             
             <div class="button-group">
